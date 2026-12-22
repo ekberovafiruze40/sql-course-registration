@@ -94,10 +94,13 @@ Boş verilənlər bazasında SQL skriptləri mütləq bu ardıcıllıqla icra ed
 5. `queries.sql` faylında hər bir sorğunun nəticəsini ayrıca görmək üçün istədiyiniz sorğunu siçanla seçib (**highlight**) `F5` basın.
 
 ### Variant 2 — `psql` (komanda sətri)
+
+```bash
 createdb -U postgres course_registration
 psql -U postgres -d course_registration -f schema.sql
 psql -U postgres -d course_registration -f data.sql
 psql -U postgres -d course_registration -f queries.sql
+```
 
 > **Qeyd (Windows istifadəçiləri üçün):** Azərbaycan əlifbasındakı hərflərin (`ə, ğ, ı, ş, ç, ö, ü`) düzgün oxunması üçün SQL Shell (`psql`) daxilində əvvəlcə `\encoding UTF8` əmrini icra edin, sonra faylları `\i 'C:/yol/schema.sql'` formatında işlədin.
 
